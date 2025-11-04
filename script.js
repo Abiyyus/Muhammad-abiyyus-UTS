@@ -1,4 +1,3 @@
-// ke halaman gejala sambil simpan data
 function lanjutGejala() {
   localStorage.setItem("nama", document.getElementById("nama").value);
   localStorage.setItem("umur", document.getElementById("umur").value);
@@ -7,7 +6,6 @@ function lanjutGejala() {
   window.location = "gejala.html";
 }
 
-// proses diagnosa
 function prosesDiagnosa() {
   const gejala = Array.from(document.querySelectorAll("input[type=checkbox]:checked"))
                       .map(cb => cb.value);
@@ -34,7 +32,6 @@ function prosesDiagnosa() {
   window.location = "hasil.html";
 }
 
-// tampilkan hasil
 function tampilkanHasil() {
   const nama = localStorage.getItem("nama");
   const umur = localStorage.getItem("umur");
@@ -52,3 +49,4 @@ function tampilkanHasil() {
     <button onclick="window.location='index.html'">Ulangi</button>
   `;
 }
+
